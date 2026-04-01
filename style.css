@@ -1,0 +1,120 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #e3f2fd, #fce4ec);
+}
+
+/* ⭐ Main container (center everything) */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Header Title */
+.title {
+    background: linear-gradient(to right, #0d47a1, #1976d2);
+    color: white;
+    padding: 20px;
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 1px;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Address */
+.address {
+    font-size: 18px;
+    margin: 10px;
+    color: #444;
+}
+
+/* Section Headings */
+h2 {
+    margin-top: 20px;
+    color: #0d47a1;
+}
+
+/* Underline */
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #1976d2;
+    margin: 8px auto;
+    border-radius: 5px;
+}
+
+/* List */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    margin: 8px auto;
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* Hover */
+li:hover {
+    transform: translateY(-5px);
+    background: #e3f2fd;
+}
+
+/* Shop Section */
+.shop {
+    margin-top: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    width: 90%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Images */
+.shop-img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.shop-img:hover {
+    transform: scale(1.08);
+}
+
+/* Owner Section */
+.owner-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.owner-card {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.owner-card:hover {
+    transform: translateY(-8px);
+}
